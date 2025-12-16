@@ -1,0 +1,224 @@
+/* General Styling */
+body {
+  background-color: #fff; /* Putih */
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #8B0000; /* Merah Tua */
+}
+
+/* Hero Section */
+.hero {
+  background-image: url('image/bg mie.png');
+  background-size: cover;
+  background-position: center;
+  color: #8B0000; /* Merah Tua */
+  padding: 224px 0;
+  text-align: center;
+}
+/* Menu */
+.menu-title {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 2rem;
+  color: #8B0000;
+}
+
+/* Button styling */
+
+.btn-red {
+  background-color: #ffff;
+  color: #8B0000;
+}
+
+.btn-outline-primary {
+  color: #8B0000;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  background-color: #8B0000;
+  color: #fff;
+}
+
+/* Styling untuk card dan hover effect */
+.card {
+  border: none; /* Menghilangkan garis pada card */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Untuk gambar dalam card */
+.card-img-top {
+  max-height: 150px;
+  object-fit: cover;
+}
+
+/* Title dan text pada card */
+.card-title {
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.card-text {
+  font-size: 1rem;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Flexbox untuk merapikan grid */
+.row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Margin bawah container */
+.container {
+  margin-bottom: 5px;
+}
+
+/* Kategori title styling */
+.category-title {
+  font-size: 2rem;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Kolom styling */
+.col-md-2 {
+  margin-bottom: 15px;
+}
+
+/* About Us Section */
+.about-section {
+  background-color: #ffffff; 
+  color: #880303;
+  padding: 60px 0;
+}
+
+.about-section h2 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.about-section .underline {
+  width: 100px;
+  height: 2px;
+  background-color: #FFD700; /* Kuning */
+  margin: 0 auto;
+}
+
+.about-section p {
+  margin-top: 20px;
+}
+
+.interactive-btn {
+  background-color: #ffff;
+  color: #8B0000;
+}
+
+
+.interactive-btn:hover {
+  background-color: #ccac00; /* Hover effect */
+}
+
+.about-img {
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Styling untuk Section Lokasi */
+.location-section {
+  padding: 60px 0;
+  background-color: #8B0000; /* Warna merah tua */
+  color: white; /* Warna teks putih */
+}
+.map-container {
+  position: relative;
+  overflow: hidden;
+  padding-top: 56.25%; /* Aspect Ratio 16:9 */
+  border-radius: 10px;
+}
+.map-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 10px;
+}
+.contact-section {
+  padding: 50px 0;
+  background-color: #8B0000;
+  color: white;
+}
+.form-control {
+  background-color: #ffffff;
+  border: none;
+  color: #000000;
+}
+.form-control::placeholder {
+  color: #000000;
+}
+.btn-primary {
+  background-color: #800000;
+  border: none;
+}
+/* Testimonials Section */
+.testimonials-section {
+  background-color: #800000; /* Background merah tua */
+  padding: 80px 0;
+  color: #fff;
+}
+
+.testimonial-card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: #333;
+}
+
+.testimonial-card:hover {
+  transform: scale(1.05); /* Efek hover */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Shadow efek pada hover */
+}
+
+.testimonial-photo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.testimonial-content h5 {
+  color: #800000; /* Warna teks merah tua */
+  font-weight: bold;
+}
+
+.testimonial-content p {
+  font-style: italic;
+  color: #333;
+}
+
+/* Mengubah latar belakang bagian Contact menjadi putih */
+.contact-section {
+  background-color: #FFFFFF; /* Putih */
+  padding: 50px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: #000; /* Warna teks hitam */
+}
+
+
